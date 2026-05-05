@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulyator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator">
+      <h1>Kalkulyator</h1>
+      <label for="display" class="sr-only">Ekran</label>
+      <input id="display" type="text" value="0" readonly />
+
+      <div class="keys" role="group" aria-label="Kalkulyator düymələri">
+        <button data-action="clear" class="action">C</button>
+        <button data-action="delete" class="action">⌫</button>
+        <button data-action="percent" class="action">%</button>
+        <button data-value="/" class="operator">÷</button>
+
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button data-value="*" class="operator">×</button>
+
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button data-value="-" class="operator">−</button>
+
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button data-value="+" class="operator">+</button>
+
+        <button data-value="0" class="zero">0</button>
+        <button data-value=".">.</button>
+        <button data-action="equals" class="equals">=</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
